@@ -3,6 +3,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="vertical"
+    android:background="@color/white"
     android:padding="16dp">
 
     <!-- Текстовое поле с почтой пользователя -->
@@ -18,9 +19,9 @@
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Выполнила студентка группы: \nИКБО-32-22 Власова Екатерина Владимировна"
-        android:textSize="16sp"
-        android:padding="8dp" />
+        android:padding="8dp"
+        android:text="Выполнил студент группы: \nИКБО-12-22 Коровин Кирилл"
+        android:textSize="16sp" />
 
     <!-- Кнопка для выхода из аккаунта -->
     <Button

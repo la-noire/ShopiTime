@@ -5,7 +5,7 @@
     android:id="@+id/itemContainer"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:background="@android:color/white"
+    android:background="@android:color/black"
     android:padding="8dp">
 
     <!-- CheckBox слева -->
@@ -24,7 +24,7 @@
         android:layout_height="wrap_content"
         android:text="Название"
         android:textAppearance="?android:attr/textAppearanceMedium"
-        android:textColor="@android:color/black"
+        android:textColor="@android:color/white"
         android:layout_marginStart="8dp"
         app:layout_constraintStart_toEndOf="@id/cbItemDone"
         app:layout_constraintTop_toTopOf="parent"

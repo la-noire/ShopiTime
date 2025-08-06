@@ -13,6 +13,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Shopifun"
+rootProject.name = "ShopiTime"
 include(":app")
  

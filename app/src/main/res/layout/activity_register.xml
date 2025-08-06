@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".activitys.RegisterActivity"
-    android:background="@color/white">
+    android:background="@color/black">
 
     <ImageButton
         android:id="@+id/back_btn"
@@ -13,7 +13,7 @@
         android:layout_height="40dp"
         android:layout_marginStart="14dp"
         android:layout_marginTop="24dp"
-        android:backgroundTint="@color/white"
+        android:backgroundTint="@color/black"
         android:src="@drawable/arrow_back"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -25,7 +25,7 @@
 
         android:layout_marginTop="50dp"
         android:text="Регистрация"
-        android:textColor="@color/black"
+        android:textColor="@color/white"
         android:textSize="30sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -56,8 +56,9 @@
             android:layout_width="242dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="9dp"
-
+            android:textColorHint="@color/white"
             android:hint="Email"
+            android:textColor="@color/white"
             android:maxLines="1" />
 
     </LinearLayout>
@@ -86,8 +87,9 @@
             android:layout_width="242dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="7dp"
-
+            android:textColorHint="@color/white"
             android:hint="Password"
+            android:textColor="@color/white"
             android:inputType="textPassword"
             android:maxLines="1" />
 
@@ -118,8 +120,9 @@
             android:layout_width="242dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="9dp"
-
+            android:textColorHint="@color/white"
             android:hint="Username"
+            android:textColor="@color/white"
             android:maxLines="1" />
 
     </LinearLayout>
@@ -129,8 +132,8 @@
         android:layout_width="268dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="50dp"
-        android:backgroundTint="@color/black"
-
+        android:backgroundTint="@color/white"
+        android:textColor="@color/black"
         android:text="Зарегестрироваться"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"

@@ -6,6 +6,7 @@
     android:id="@+id/listsFragmentLayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/black"
     android:padding="8dp">
 
     <!-- Заголовок "Ваши списки" -->
