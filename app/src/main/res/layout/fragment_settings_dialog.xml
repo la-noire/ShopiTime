@@ -20,7 +20,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:padding="8dp"
-        android:text="Выполнил студент группы: \nИКБО-12-22 Коровин Кирилл"
+        android:text="Выполнил студент группы: \nИКБО-12-22 Коровин Кирилл Константинович"
         android:textSize="16sp" />
 
     <!-- Кнопка для выхода из аккаунта -->
